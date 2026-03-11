@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Input Sulawesi Tengah</title>
+</head>
+<body>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+        <table>
+            <tr>
+                <td>Nama:</td>
+                <td><input type="text" placeholder="Masukkan nama"></td>
+            </tr>
+
+            <tr>
+                <td>Jenis Kelamin:</td>
+                <td>
+                    <input type="radio" id="l" name="jk"><label for="l"> Laki-laki</label>
+                    <input type="radio" id="p" name="jk"><label for="p"> Perempuan</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Unggah File:</td>
+                <td><input type="file"></td>
+            </tr>
+
+            <tr>
+                <td>Kata Sandi:</td>
+                <td><input type="password" placeholder="Masukkan kata sandi"></td>
+            </tr>
+
+            <tr>
+                <td>Hobi:</td>
+                <td>
+                    <input type="checkbox" id="baca"><label for="baca"> Membaca</label>
+                    <input type="checkbox" id="olahraga"><label for="olahraga"> Olahraga</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td valign="top">Komentar:</td>
+                <td><textarea rows="4" cols="40" placeholder="Masukkan komentar"></textarea></td>
+            </tr>
+
+            <tr>
+                <td>Pilih Kota:</td>
+                <td>
+                    <select name="kota">
+                        <option value="palu">Palu</option>
+                        <option value="poso">Poso</option>
+                        <option value="luwuk">Luwuk</option>
+                        <option value="toli-toli">Toli-Toli</option>
+                        <option value="donggala">Donggala</option>
+                        <option value="parigi">Parigi</option>
+                        <option value="morowali">Morowali</option>
+                        <option value="banggai">Banggai</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Pilih Minat (Listbox):</td>
+                <td>
+                    <select name="minat" size="3" style="width: 100px;">
+                        <option value="tekno">Teknologi</option>
+                        <option value="sains">Sains</option>
+                        <option value="seni">Seni</option>
+                        <option value="sosial">Sosial</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <button type="submit">Kirim</button>
+                    <button type="reset">Reset</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
